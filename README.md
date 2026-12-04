@@ -2,7 +2,7 @@
 
 An Akinator-style guesser for PSYC 304 (Brain and Behaviour, UBC). Think of a neuron visualization technique from class, answer yes / no / don’t know, and the app works out which one it is.
 
-**Live site:** `https://USERNAME.github.io/visualization-akinator/`
+**Live site:** `https://fareesah.github.io/visualization-akinator/`
 
 Techniques covered: Golgi stain, dye filling neurons, immunohistochemistry, genetically encoded fluorescent proteins, expressing fluorescent proteins with viruses.
 
