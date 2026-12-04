@@ -1,0 +1,108 @@
+{
+  "questions": [
+    {
+      "id": "dead",
+      "text": "Is the tissue dead (chemically fixed) rather than alive?"
+    },
+    {
+      "id": "antibody",
+      "text": "Does it use antibodies to find a specific protein?"
+    },
+    {
+      "id": "silver",
+      "text": "Does it use a silver-based chemical stain?"
+    },
+    {
+      "id": "sparse",
+      "text": "Does it label only a small, random fraction of neurons (roughly 1–5%)?"
+    },
+    {
+      "id": "pipette",
+      "text": "Are individual neurons picked out and filled with dye by hand, for example through a micropipette?"
+    },
+    {
+      "id": "gene",
+      "text": "Do the cells make their own fluorescent protein (like GFP) from an introduced gene?"
+    },
+    {
+      "id": "virus",
+      "text": "Is a virus used to deliver that gene?"
+    },
+    {
+      "id": "transgenic",
+      "text": "Is the fluorescent gene built into the animal’s genome (a transgenic animal)?"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Golgi stain",
+      "desc": "Fixed tissue is treated with potassium dichromate and silver nitrate. Only a small random fraction of neurons take up the stain, but those fill completely and turn black, showing dendrites and spines.",
+      "a": {
+        "dead": 1,
+        "antibody": 0,
+        "silver": 1,
+        "sparse": 1,
+        "pipette": 0,
+        "gene": 0,
+        "virus": 0,
+        "transgenic": 0
+      }
+    },
+    {
+      "name": "Dye filling neurons",
+      "desc": "A dye is delivered into individual, chosen neurons and spreads through the cell, revealing its full shape.",
+      "a": {
+        "dead": 1,
+        "antibody": 0,
+        "silver": 0,
+        "sparse": 0,
+        "pipette": 1,
+        "gene": 0,
+        "virus": 0,
+        "transgenic": 0
+      }
+    },
+    {
+      "name": "Immunohistochemistry",
+      "desc": "Antibodies bind a specific protein in fixed tissue, and an attached tag makes every cell that contains the protein visible.",
+      "a": {
+        "dead": 1,
+        "antibody": 1,
+        "silver": 0,
+        "sparse": 0,
+        "pipette": 0,
+        "gene": 0,
+        "virus": 0,
+        "transgenic": 0
+      }
+    },
+    {
+      "name": "Genetically encoded fluorescent proteins",
+      "desc": "An animal is engineered so that particular cells make a fluorescent protein such as GFP, which lets living cells be imaged.",
+      "a": {
+        "dead": 0,
+        "antibody": 0,
+        "silver": 0,
+        "sparse": null,
+        "pipette": 0,
+        "gene": 1,
+        "virus": 0,
+        "transgenic": 1
+      }
+    },
+    {
+      "name": "Expressing fluorescent proteins with viruses",
+      "desc": "A modified virus carries the gene for a fluorescent protein into cells, often in one chosen brain region, so living cells light up.",
+      "a": {
+        "dead": 0,
+        "antibody": 0,
+        "silver": 0,
+        "sparse": null,
+        "pipette": 0,
+        "gene": 1,
+        "virus": 1,
+        "transgenic": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "visualization-akinator",
+  "version": "1.0.0",
+  "description": "Akinator-style guesser for neuroscience visualization techniques (PSYC 304, UBC)",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
